@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang='es'>
+
+<head>
+<meta charset='UTF-8'>
+<meta name='viewport' content='width=device-width, initial-scale=1.0'>
+<meta name='description' content='Sitio web con información sobre los ajolotes y su peligro de extinción.'>
+<meta name='keywords' content='Ajolote,Conservación,Apoyo,Ayuda,información'>
+<meta name='author' content='Juan Rivera'>
+<link rel="stylesheet" href="css/styles.css">
+<title>Advocacy Website</title>
+<link rel="icon" type="image/x-icon" href="images/favicon.ico">
+<script src="js/script.js" defer></script>
+</head>
+
+<body>
+
+<header>
+<div class='heading'>
+<a href='index.html'>
+<img src='images/logo.png' width='58' height='auto'>
+</a>
+<h1>¡Salva a los ajolotes!</h1>
+</div>
+
+<nav>
+  <ul>
+    <li><a href="index.html">Principio</a></li>
+    <li><a href="about.html">Sobre</a></li>
+    <li><a href="help.html">Contacto</a></li>
+    <li><a href="resources.html">Recursos</a></li>
+  </ul>
+</nav>
+</header>
+
+<div class="todo">
+
+<main>
+
+<div class='formulario'>
+<form id='formularioMensaje'>
+  <label for="nombre">Nombre:</label>
+  <br>
+  <input type="text" id="nombre" name="usuario" required placeholder='Entre su nombre'>
+  <br>
+  <label for="correo">Correo Electrónico:</label>
+  <br>
+  <input type="email" id="email" name="correo_electronico" required placeholder="ejemplo@sitio.com">
+  <br>
+  <label for="mensaje">Mensaje:</label>
+  <br>
+  <textarea id="mensaje" name="mensaje_de_usuario" rows="4" required placeholder="¡Entre su mensaje!"></textarea>
+  <br>
+  <button type="submit" data-missing="false">Enviar</button>
+</form>
+
+<p>¿Alguna pregunta? ¿Desea saber como ayudar a la causa? ¿Tiene algun mensaje para nosotros? ¡Contactanos!</p>
+</div>
+
+<div id="mensajeAceptado">
+  ¡Tu mensaje se ha recibido!
+</div>
+
+</div>
+
+</main>
+
+
+<footer>
+Juan Rivera - Recinto de Ponce de la Universidad Interamericana - 2026
+</footer>
+
+</div>
+
+</body>
+</html>
